@@ -1,0 +1,11 @@
+.site-footer {
+  border-top: 2px solid #2f2f4f; /* Deep muted indigo */
+  padding: 24px 0;
+  color: var(--text-secondary);
+  background: linear-gradient(to right, #2f2f4f, #4b0082, #4169e1); /* Deep indigo to indigo to royal blue */
+  transition: background 0.6s ease;
+}
+
+.site-footer:hover {
+  background: linear-gradient(to right, #4169e1, #4b0082, #2f2f4f); /* Reverse gradient on hover */
+}

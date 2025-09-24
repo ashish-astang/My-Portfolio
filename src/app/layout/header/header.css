@@ -1,0 +1,65 @@
+:root {
+  --bg-gradient: linear-gradient(90deg, #3b0000, #5c0000, #7f0000); /* Crimson gradient */
+  --border-color: rgba(255, 215, 0, 0.4); /* Golden border */
+  --accent-color: #facc15; /* Warm golden yellow */
+  --text-primary: #fff8e7; /* Soft ivory white */
+  --hover-bg: rgba(250, 204, 21, 0.2); /* Golden hover */
+  --shadow-color: rgba(250, 204, 21, 0.2); /* Warm shadow */
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: saturate(180%) blur(12px);
+  background: var(--bg-gradient);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 2px 6px var(--shadow-color);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 20px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+}
+
+.links a {
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  background-color: transparent;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+  box-shadow: 0 0 0 2px var(--accent-color) inset;
+}
+
+@media (max-width: 640px) {
+  .links {
+    gap: 10px;
+  }
+  .links a {
+    padding: 6px 10px;
+  }
+}
