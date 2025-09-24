@@ -14,5 +14,5 @@ import { FooterComponent } from './layout/footer/footer';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Piyush-Portfolio');
+  protected readonly title = signal('Ashish-Portfolio');
 }
